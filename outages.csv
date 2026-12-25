@@ -1,4 +1,1 @@
 crew_qty,customer_qty,incident_status,latitude,longitude
-1,1,EN_ROUTE,35.049125,-85.286
-1,0,OUTAGE_REPORTED,35.046679,-85.153065
-2,1,REPAIR_IN_PROGRESS,35.063367,-85.150373
